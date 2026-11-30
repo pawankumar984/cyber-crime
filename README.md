@@ -70,7 +70,7 @@ Tool-usage screenshots are provided in screenshots/:
 Authorship Declaration
 I declare that the analysis, scripts, simulated evidence, and report in this repository were prepared by me for Assignment 1 (Unit 1: Foundations of Digital Forensics), as an educational simulation. All "evidence" is synthetic and was generated specifically for this exercise; no real persons, devices, accounts, or financial data are involved.
 
-Name: Kazi Shabnam Ali Roll No. / Student ID: 2301420047 Course: B.Tech CSE (Data Science) Date: 21-08-2026 Signature: Kazi Shabnam Ali
+Name: Pawan Kumar Roll No. / Student ID: 2301730223 Course: B.Tech CSE ai&ml Date: 21-08-2026 Signature: Pawan Kumar
 
 Evaluation Cross-Reference
 Criterion (Marks)	Where addressed
